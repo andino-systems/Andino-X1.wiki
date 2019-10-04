@@ -1,5 +1,4 @@
-**1. [Home](https://github.com/andino-systems/Andino-X1/wiki)
+**1. [Home](https://github.com/andino-systems/Andino-X1/wiki)**
 2. Andino X1 BaseBoard
    1. [Preparing Raspberry Pi to use UART](https://github.com/andino-systems/Andino-X1/wiki/Preparing-the-Raspberry-Pi-to-use-UART)
 
-**
