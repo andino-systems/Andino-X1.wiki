@@ -1,3 +1,3 @@
-* Home
-* Andino X1 BaseBoard
-   * Preparing Raspberry Pi to use UART
+1. Home
+2. Andino X1 BaseBoard
+   2.1. Preparing Raspberry Pi to use UART
