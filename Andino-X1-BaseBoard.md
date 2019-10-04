@@ -1,0 +1,1 @@
+This section gives an introduction to the BaseBoard of the Andino X1. 
