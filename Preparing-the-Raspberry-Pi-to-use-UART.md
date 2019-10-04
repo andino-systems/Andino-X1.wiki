@@ -1,0 +1,1 @@
+This page gives a How-To guide to configure the Raspberry Pi to use UART. 
