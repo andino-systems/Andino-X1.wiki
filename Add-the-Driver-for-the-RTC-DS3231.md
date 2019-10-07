@@ -1,7 +1,7 @@
 This section gives a configuration to add the RTC DS3231 on the BaseBoard and configure it in the Raspberry Pi.
 When installing the RTC, please note to skip the first pin. The RTC starts at PIN 2 (3.3 Volt). Otherwise the RTC will be destroyed.
 
-<img src="img/install-rtc.png" style="margin:10px;clear:both;width:400px">
+<img src="img/install-rtc.png" style="margin:10px;clear:both;width:200px">
 
 Enable I2C and add the Module the RTC DS3231
 ```bash
