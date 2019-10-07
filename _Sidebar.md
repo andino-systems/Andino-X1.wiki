@@ -2,4 +2,5 @@
 2. **[Andino X1 BaseBoard](https://github.com/andino-systems/Andino-X1/wiki/Andino-X1-BaseBoard)**
    1. [Preparing Raspberry Pi to use UART](https://github.com/andino-systems/Andino-X1/wiki/Preparing-the-Raspberry-Pi-to-use-UART)
    2. [Add the Driver for the RTC DS3231](https://github.com/andino-systems/Andino-X1/wiki/Add-the-Driver-for-the-RTC-DS3231)
+   3. [Programm your own Firmware](https://github.com/andino-systems/Andino-X1/wiki/Programm-your-own-Firmware)
 
