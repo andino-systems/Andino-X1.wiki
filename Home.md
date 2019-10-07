@@ -3,7 +3,7 @@ Welcome to the Andino X1 Wiki!
 
 You can find in this wiki information about the Andino X1. 
 
-**Currently the wiki is under construction. You can find documentation in the repository.**
+**Currently the wiki is under construction. You can find other documentation in the repository.**
 
 ## What is the Andino X1?
 ![Andino X1 - Raspberry Pi on DIN Rail](img/Andino-X1-Raspberry-Pi-in-der-industrie.png)
