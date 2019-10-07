@@ -1,0 +1,50 @@
+In this tutorial we use the [Arduino IDE](https://www.arduino.cc/en/Main/Software) to programm the firmware. There are two different Microcontrollers that ships with the Andino X1: ATmega168 (Devices with version =< 201903xxx) or ATmega328 (Devices with version > 201903xxx). 
+#### Preparing the IDE
+For both versions you need to choose in the menu ``Tools`` as the Board ``Arduino Pro or Mini``. Then you choose for the processor ``ATmega168 (3.3V, 8MHz)`` or ``ATmega328 (3.3V, 8MHz)`` depending on the version. 
+<img src="img/arduino-settings-both.png">
+
+#### Preparing the Microcontroller
+To Flash a new firmware on the microcontroller from your PC you need to set the Jumper to USB. Refer to the images below for the correct configuration.
+<img src="img/jumper2.png">
+<img src="img/jumper.png">
+
+**Attention:** If you are **finished with programming** and **tested** the firmware you need to set the jumpers back to the Raspberry Pi configuration.
+
+#### Programming
+To use the pins you must set Pin definitions in the programm. A template for the in- and output pins are in the following code section:
+```cpp
+#define IN_1       7 // PD7  
+#define IN_1_PORT  PIND
+#define IN_1_PIN   7
+
+#define IN_2       6 // PD6
+#define IN_2_PORT  PIND
+#define IN_2_PIN   6
+
+#define OUT_1     14 // PC0 analog 0  
+#define OUT_2     15 // PC1 analog 1  
+
+void setup() 
+{
+	pinMode(IN_1,INPUT);   
+	digitalWrite(IN_1, HIGH); // activate pull up resistor  	
+	pinMode(IN_2,INPUT);   
+	digitalWrite(IN_2, HIGH); // activate pull up resistor  
+	pinMode(OUT_1,OUTPUT);  
+	pinMode(OUT_2,OUTPUT);  
+}
+
+void loop()
+{
+    digitalWrite(OUT_1, 1);
+    digitalWrite(OUT_1, 0);
+    digitalWrite(OUT_2, 1);
+    digitalWrite(OUT_2, 0);
+    if( bitRead( IN_1_PORT, IN_1_PIN ) )
+    {
+        //Do stuff
+    }
+}
+```
+ 
+
