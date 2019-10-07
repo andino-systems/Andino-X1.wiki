@@ -1,5 +1,4 @@
-## Add the Driver for the RTC DS3231
-This section gives a configuration to replace the hardware clock of the Raspberry Pi with the RTC DS3231 on the BaseBoard.
+This section gives a configuration to add the RTC DS3231 on the BaseBoard and configure it in the Raspberry Pi.
 When installing the RTC, please note to skip the first pin. The RTC starts at PIN 2 (3.3 Volt). Otherwise the RTC will be destroyed.
 
 <img src="img/install-rtc.png" style="margin:10px;clear:both;width:400px">
