@@ -1,6 +1,6 @@
 In this tutorial we use the [Arduino IDE](https://www.arduino.cc/en/Main/Software) to programm the firmware. There are two different Microcontrollers that ships with the Andino X1: ATmega168 (Devices with version =< 201903xxx) or ATmega328 (Devices with version > 201903xxx). 
 #### 1. Preparing the IDE
-For both versions you need to choose in the menu ``Tools`` as the Board ``Arduino Pro or Mini``. Then you choose for the processor ``ATmega168 (3.3V, 8MHz)`` or ``ATmega328 (3.3V, 8MHz)`` depending on the version. 
+For both versions you need to choose in the menu ``Tools`` as the Board ``Arduino Pro or Mini``. Then choose ``ATmega168 (3.3V, 8MHz)`` or ``ATmega328 (3.3V, 8MHz)`` as the processor depending on the version. 
 <img src="img/arduino-settings-both.png">
 
 #### 2. Preparing the Microcontroller

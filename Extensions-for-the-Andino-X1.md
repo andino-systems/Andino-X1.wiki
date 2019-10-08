@@ -1,5 +1,6 @@
 In this section you can find information about the extensions of the Andino-X1 BaseBoard. The following extensions are available:
 - 1 Input and 2 Relay Extension
+- 3 Inputs Extension
 - 5 Inputs Extension
 - CAN Bus Extension
 - Dual RS232 Extension
