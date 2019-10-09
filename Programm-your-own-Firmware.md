@@ -4,7 +4,7 @@ For both versions you need to choose in the menu ``Tools`` as the Board ``Arduin
 <img src="img/arduino-settings-both.png">
 
 #### 2. Preparing the Microcontroller
-To Flash a new firmware on the microcontroller from your PC you need to set the Jumper to USB. Refer to the images below for the correct configuration.
+To Flash a new firmware on the microcontroller from your PC you need to set the Jumper to USB. Refer to the images below for the correct jumper settings.
 <img src="img/jumper2.png">
 <img src="img/jumper.png">
 
@@ -26,6 +26,7 @@ To use the pins you must set Pin definitions in the programm. An example use of 
 
 void setup() 
 {
+    //set input pins and output pins
 	pinMode(IN_1,INPUT);   
 	digitalWrite(IN_1, HIGH); // activate pull up resistor  	
 	pinMode(IN_2,INPUT);   
@@ -34,12 +35,19 @@ void setup()
 	pinMode(OUT_2,OUTPUT);  
 }
 
+//Do some other stuff...
+
 void loop()
 {
+    //Maybe some other instructions...
+
+    //
     digitalWrite(OUT_1, 1);
     digitalWrite(OUT_1, 0);
     digitalWrite(OUT_2, 1);
     digitalWrite(OUT_2, 0);
+
+    //check for incoming signals
     if( bitRead( IN_1_PORT, IN_1_PIN ) )
     {
         //Do stuff

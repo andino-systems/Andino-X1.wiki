@@ -6,19 +6,15 @@ You can find in this wiki information about the Andino X1.
 **Currently the wiki is under construction. You can find other documentation in the repository.**
 
 ## What is the Andino X1?
-![Andino X1 - Raspberry Pi on DIN Rail](img/Andino-X1-Raspberry-Pi-in-der-industrie.png)
+<p style="text-align:center;"><img src="img/Andino-X1-Raspberry-Pi-in-der-industrie.webp"  style="width:70%;height:auto;"></p>
 
-The [Andino X1][1] is a microcontroller board for the Raspberry Pi in a DIN-rail housing for installation in a control cabinet. It is used to adapt digital inputs and outputs for a voltage of 24 V. The X1 has its own microcontroller for precise signal preprocessing and adaptation of signal generators and actuators. It also contains a Raspberry Pi (2/3). The inputs and outputs as well as the power supply of the Pi are optimally protected. Communication between the microcontroller and the Pi takes place via the UART interface.
-
-The [Andino X1][1] offers the following advantages:
-
-The sensitive GPIO of the Raspberry Pi are protected. Fast signals can be precisely detected by the microcontroller. Actuators and sensors can be electrically connected to the Raspberry Pi. It provides an industrial power supply for the Raspberry Pi. Customized adapters from the Raspberry Pi GPIO or the micro controller IO can be connected electrically to terminals. Provides mounting on a DIN rail for installation in manifolds.
+The [Andino X1][1] is a microcontroller board for the Raspberry Pi in a DIN-rail housing for installation in a control cabinet. It is used to adapt digital inputs and outputs for a voltage of 24 V. The X1 has its own microcontroller for precise signal preprocessing and adaptation of signal generators and actuators. It also contains a Raspberry Pi (2/3). The inputs and outputs as well as the power supply of the Pi are optimally protected. It ships with two inputs and two relay outputs. Communication between the microcontroller and the Pi takes place via an UART interface.  
 
 ### Raspberry Pi compatible 
-The 40-pin connector is compatible with Raspberry Pi 2 B and Raspberry Pi 3
+The 40-pin connector from the Andino X1 BaseBoard is compatible with Raspberry Pi 2 B and Raspberry Pi 3. The sensitive GPIO pins of the Raspberry Pi are protected from surge or other damaging effects.
 
 ### Arduino compatible 
-The Atmel microcontroller of the Andino X1 comes with an Arduino-compatible bootloader. The combination of Arduino and Raspberry Pi on the Andino X1 is ideally suited for use in home automation and sensor technology, as well as in more demanding industrial automation applications. The strengths of both boards complement each other perfectly. While the single-board computer Raspberry Pi can perform complex tasks (eg hosting of database and WebServer) as a full-value computer, the Arduino microcontroller can take care of the fast signal pre-processing. The Atmel Controller communicates via UART with the Pi. Programmable is the X1 with the Arduino IDE via USB from a PC or from a Raspberry (firmware update in the field).
+The Atmel microcontroller of the Andino X1 comes with an Arduino-compatible bootloader. The combination of Arduino and Raspberry Pi on the Andino X1 is ideally suited for use in home automation and sensor technology, as well as in more demanding industrial automation applications. The strengths of both boards complement each other perfectly. While the single-board computer Raspberry Pi can perform complex tasks (e.g. hosting of database and WebServer) as a full-value computer, the Arduino microcontroller can take care of the fast signal pre-processing. The Atmel Controller communicates via UART with the Pi. The microcontroller can be programmed via USB and an Arduino compatible IDE (e.g. [Arduino IDE](https://www.arduino.cc/en/main/software) or alternatively from the integrated Raspberry.
 
 ### Integrated power supply 
 The X1 board has a 9-24V wide-range DC input with reverse polarity protection. Powerful, reliable, stable power supply: 5 Volt, 2.6 Amp – enough power for the Raspberry, your USB hardware and customer-specific adaptation. The integrated EMC protection circuits protect the Pi from voltage surges and current surges on the supply line.
