@@ -11,4 +11,5 @@ In this section you can find information about the extensions of the Andino-X1 B
 ### Screw terminal connectors
 In this picture you can see the screw terminal for the connectors. There are 5 ports for I/O (A to E) and 2 for the power source. 
 
-!{width:60%; height:auto; text-align:cetner;}img/extension-connector-small.webp!
+!{width:70%; height:auto; text-align:cetner;}img/extension-connector-small.webp!
+
