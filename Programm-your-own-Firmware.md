@@ -1,12 +1,12 @@
 In this tutorial we use the [Arduino IDE](https://www.arduino.cc/en/Main/Software) to programm the firmware. There are two different Microcontrollers that ships with the Andino X1: ATmega168 (Devices with version =< 201903xxx) or ATmega328 (Devices with version > 201903xxx). 
 #### 1. Preparing the IDE
 For both versions you need to choose in the menu ``Tools`` as the Board ``Arduino Pro or Mini``. Then choose ``ATmega168 (3.3V, 8MHz)`` or ``ATmega328 (3.3V, 8MHz)`` as the processor depending on the version. 
-<p style="text-align:center;"><img src="img/arduino-settings-both.webp"  style="width:100%;height:auto;"></p>
+<p style="text-align:center;"><img src="img/arduino-settings-both.png"  style="width:100%;height:auto;"></p>
 
 #### 2. Preparing the Microcontroller
 To Flash a new firmware on the microcontroller from your PC you need to set the Jumper to USB. Refer to the images below for the correct jumper settings.
-<p style="text-align:center;"><img src="img/jumper2.webp"  style="width:100%;height:auto;"></p>
-<p style="text-align:center;"><img src="img/jumper.webp"  style="width:100%;height:auto;"></p>
+<p style="text-align:center;"><img src="img/jumper2.png"  style="width:100%;height:auto;"></p>
+<p style="text-align:center;"><img src="img/jumper.png"  style="width:100%;height:auto;"></p>
 
 **Attention:** If you are **finished with programming** and **tested** the firmware you need to set the jumpers back to the Raspberry Pi configuration.
 
@@ -55,4 +55,4 @@ void loop()
 }
 ```
 The complete pin layout is in the next picture. Note that you can use the in- and output pins A to E to ge/send data (or signals) from/to an external device.
- <img src="img/extension.webp">
+ <img src="img/extension.png">

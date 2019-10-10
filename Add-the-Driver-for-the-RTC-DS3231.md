@@ -2,7 +2,7 @@ This section gives a configuration to add the RTC DS3231 on the BaseBoard and co
 When installing the RTC, please note to skip the first pin. The RTC starts at PIN 2 (3.3 Volt). Refer to the picture below for the exact pin selection.
 **Otherwise the RTC will be destroyed.** 
 
-<p style="text-align:center;"><img src="img/install-rtc.webp" style="width:70%;height:auto;"></p>
+<p style="text-align:center;"><img src="img/install-rtc.png" style="width:70%;height:auto;"></p>
 
 Enable I2C and add the RTC DS3231 module in ``/boot/config.txt`` with nano (or an other texteditor). Just uncomment dtparam=i2c_arm=on and add the dtoverlay=i2c-rtc,ds3231 to the boot configuration.
 

@@ -6,7 +6,7 @@ You can find in this wiki information about the Andino X1.
 **Currently the wiki is under construction. You can find other documentation in the repository.**
 
 ## What is the Andino X1?
-<p style="text-align:center;"><img src="img/Andino-X1-Raspberry-Pi-in-der-industrie.webp"  style="width:60%;height:auto;"></p>
+<p style="text-align:center;"><img src="img/Andino-X1-Raspberry-Pi-in-der-industrie.png"  style="width:60%;height:auto;"></p>
 
 The [Andino X1][1] is a microcontroller board for the Raspberry Pi in a DIN-rail housing for installation in a control cabinet. It is used to adapt digital inputs and outputs for a voltage of 24 V. The X1 has its own microcontroller for precise signal preprocessing and adaptation of signal generators and actuators. It also contains a Raspberry Pi (2/3). The inputs and outputs as well as the power supply of the Pi are optimally protected. It ships with two inputs and two relay outputs. Communication between the microcontroller and the Pi takes place via an UART interface.  
 
