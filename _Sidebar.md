@@ -10,6 +10,7 @@
    4. [CAN Bus Extension](https://github.com/andino-systems/Andino-X1/wiki/Can-Bus-Extension)
    5. [Dual Channel RS232 Extension](https://github.com/andino-systems/Andino-X1/wiki/Dual-Channel-RS232-Extension)
    6. [LoRaWAN, 2G and 4G Extension](https://github.com/andino-systems/Andino-X1/wiki/LoRaWAN,-2G-und-4G-Extension)
-   7. [RaZberry Extension](https://github.com/andino-systems/Andino-X1/wiki/)
-   8. [RS485 / RS422 Extension](https://github.com/andino-systems/Andino-X1/wiki/)
+   7. [ZWave RaZberry Extension](https://github.com/andino-systems/Andino-X1/wiki/ZWave-RaZberry-Extension)
+   8. [RS485\RS422 Extension](https://github.com/andino-systems/Andino-X1/wiki/)
+
 
