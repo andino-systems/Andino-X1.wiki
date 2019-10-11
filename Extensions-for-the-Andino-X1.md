@@ -4,8 +4,8 @@ In this section you can find information about the extensions of the Andino-X1 B
 - 5 Inputs Extension
 - CAN Bus Extension
 - Dual RS232 Extension
-- Dual RS232 WAN extension for LoRaWAN, 2G and 4G
-- Dual RS232 WAN extension for RaZberry shield
+- LoRaWAN, 2G and 4G Extension
+- RaZberry Extension
 - RS485 / RS422 Extension
 
 ### Screw terminal connectors
