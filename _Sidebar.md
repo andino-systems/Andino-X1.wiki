@@ -1,9 +1,15 @@
 1. **[Home](https://github.com/andino-systems/Andino-X1/wiki)**
 2. **[Andino X1 BaseBoard](https://github.com/andino-systems/Andino-X1/wiki/Andino-X1-BaseBoard)**
-   1. [Preparing Raspberry Pi to use UART](https://github.com/andino-systems/Andino-X1/wiki/Preparing-the-Raspberry-Pi-to-use-UART)
+   1. [Preparing Raspberry Pi](https://github.com/andino-systems/Andino-X1/wiki/Preparing-the-Raspberry-Pi)
    2. [Add the Driver for the RTC DS3231](https://github.com/andino-systems/Andino-X1/wiki/Add-the-Driver-for-the-RTC-DS3231)
    3. [Programm your own Firmware](https://github.com/andino-systems/Andino-X1/wiki/Programm-your-own-Firmware)
 3. **[Extensions for the Andino-X1](https://github.com/andino-systems/Andino-X1/wiki/Extensions-for-the-Andino-X1)**
    1. [1 Input and 2 Relay Extension](https://github.com/andino-systems/Andino-X1/wiki/1-Input-and-2-Relay-Extension)
    2. [3 Inputs Extension](https://github.com/andino-systems/Andino-X1/wiki/3-Inputs-Extension)
    3. [5 Inputs Extension](https://github.com/andino-systems/Andino-X1/wiki/5-Inputs-Extension)
+   4. [CAN Bus Extension](https://github.com/andino-systems/Andino-X1/wiki/Can-Bus-Extension)
+   5. [Dual Channel RS232 Extension](https://github.com/andino-systems/Andino-X1/wiki/Dual-Channel-RS232-Extension)
+   6. [LoRaWAN, 2G and 4G Extension](https://github.com/andino-systems/Andino-X1/wiki/)
+   7. [RaZberry Extension](https://github.com/andino-systems/Andino-X1/wiki/)
+   8. [RS485 / RS422 Extension](https://github.com/andino-systems/Andino-X1/wiki/)
+
