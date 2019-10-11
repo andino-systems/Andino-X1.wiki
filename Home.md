@@ -31,6 +31,30 @@ The hardware extensions can be connected via the SPI and I2C interface of the Ra
 ### Realtime Clock (RTC)
 The integrated, battery-buffered RTC provides the correct time even if no NTP (time) server is available. The high-precision time chip DS3231 from Dallas Semiconductors is used. Due to the internal temperature compensation of the oscillator, the chip achieves a very high accuracy of ± 2ppm at 0 ° C to + 40 ° C.
 
+### Application examples
+* Data collection on production machines
+* Collect and count Number of items, products
+* Downtime detection
+* Create Performance indicators Creation such as OEE, GAE and utilization
+* Data collection at environmental monitoring stations
+* Telecontrol and protocol converters
+* Central in the house automation
+* IoT nodes
+
+### Programming examples
+
+**[How to use Andino X1 with Node red](https://github.com/andino-systems/Andino-X1/tree/master/src/node-red-contrib-andinox1)**   
+**[How to use Andino X1 with python](https://github.com/andino-systems/Andino-X1/tree/master/src/python)**   
+**[Example Firmware](https://github.com/andino-systems/Andino-X1/tree/master/src/firmware/counting)**   
+
+
+Author
+-----
+
+* 2017 by [AndinoSystems][2]
+* [Contact us by email](mailto:info@andino.systems)
+
+
 [1]:https://andino.systems/andino-x1/
 [2]:https://github.com/andino-systems/Andino-X1
 [3]:https://github.com/andino-systems/Andino-X1/tree/master/doc/BaseBoard
