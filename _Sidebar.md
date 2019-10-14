@@ -3,6 +3,7 @@
    1. [Preparing Raspberry Pi](https://github.com/andino-systems/Andino-X1/wiki/Preparing-the-Raspberry-Pi)
    2. [Add the Driver for the RTC DS3231](https://github.com/andino-systems/Andino-X1/wiki/Add-the-Driver-for-the-RTC-DS3231)
    3. [Programm your own Firmware](https://github.com/andino-systems/Andino-X1/wiki/Programm-your-own-Firmware)
+   4. [Install SC16IS752 overlay](https://github.com/andino-systems/Andino-X1/wiki/Install-SC16IS752-overlay)
 3. **[Extensions for the Andino-X1](https://github.com/andino-systems/Andino-X1/wiki/Extensions-for-the-Andino-X1)**
    1. [1 Input and 2 Relay Extension](https://github.com/andino-systems/Andino-X1/wiki/1-Input-and-2-Relay-Extension)
    2. [3 Inputs Extension](https://github.com/andino-systems/Andino-X1/wiki/3-Inputs-Extension)
