@@ -19,7 +19,7 @@ dtoverlay=sc16is752-spi0,int_pin=7
 Finally reboot the RasPi ``sudo reboot`` and check if ``/dev/ttySC0`` and ``/dev/ttySC1`` are available.
 
 ### More information and problems
-For more information about device tree, overlays and parameters you can visit the (documentation of raspi)[https://www.raspberrypi.org/documentation/configuration/device-tree.md]. 
-For problems with the device tree of the SC16IS752 you can do a ``sudo rpi-update`` (and ``sudo reboot``) or you can look at (this thread)[https://www.raspberrypi.org/forums/viewtopic.php?t=146908&p=1083915#p1024636] for more help. 
+For more information about device tree, overlays and parameters you can visit the [documentation of raspi](https://www.raspberrypi.org/documentation/configuration/device-tree.md). 
+For problems with the device tree of the SC16IS752 you can do a ``sudo rpi-update`` (and ``sudo reboot``) or you can look at [this thread](https://www.raspberrypi.org/forums/viewtopic.php?t=146908&p=1083915#p1024636) for more help. 
 
 
