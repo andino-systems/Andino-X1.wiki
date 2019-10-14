@@ -44,5 +44,3 @@ Set Hardware Flow to No, set Device to /dev/ttyAMA0 or /dev/serial0, set BPS to 
 	 | Exit                     |
 	 | Exit from Minicom        |
 	 +--------------------------+
-
-

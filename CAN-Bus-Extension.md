@@ -3,7 +3,7 @@ This Extension adds a CAN Bus interface to the Raspberry Pi on the Andino X1.
 <div style="text-align:center;"><img src="img/can-shield.png" style="width:80%;height:auto;"></div>
 
 ### Connectors
-On the screw terminal, the port ``A`` interfaces to the CAN-L wire and the port ``E`` interfaces to the CAN-H wire.
+On the screw terminal, the port ``A`` interfaces to the *CAN-L* wire and the port ``E`` interfaces to the *CAN-H* wire.
 
 <div style="text-align:center;"><img src="img/can.png" style="width:50%;height:auto;"></div>
 
