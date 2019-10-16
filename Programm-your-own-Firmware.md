@@ -54,5 +54,5 @@ void loop()
     }
 }
 ```
-The complete pin layout is in the next picture. Note that you can use the in- and output pins A to E to ge/send data (or signals) from/to an external device.
+The complete pin layout is in the next picture. Note that you can use the in- and output pins A to E to get/send data (or signals) from/to an external device.
  <img src="img/extension.png">

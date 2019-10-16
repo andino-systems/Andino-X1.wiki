@@ -1,7 +1,7 @@
 This guide describes the installation of the RaZberry module on the Raspberry Pi with the RS232-WAN extension shield as an internal connection. 
 
 ## Prerequisites
-Like the [LoRaWAN Extension](https://github.com/andino-systems/Andino-X1/tree/master/doc/RS232_LoraWAN_2G_4G) this extension has the same connection shield as the RaZberry. So on a freshly installed Rasbian you should (install the SCI16IS752 overlay)[https://github.com/andino-systems/Andino-X1/wiki/Install-SC16IS752-overlay].
+Like the [LoRaWAN Extension](https://github.com/andino-systems/Andino-X1/tree/master/doc/RS232_LoraWAN_2G_4G) this extension has the same connection shield. So on a freshly installed Rasbian you should [install the SCI16IS752 overlay](https://github.com/andino-systems/Andino-X1/wiki/Install-SC16IS752-overlay).
 
 ## Installation of the Z-Way server
 To install the Z-Way server just type in the terminal.
