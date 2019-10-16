@@ -13,7 +13,10 @@ In this picture you can see the screw terminal for the connectors. There are 5 p
 
 <p style="text-align:center;"><img src="img/extension-connector-small.png" style="width:60%;height:auto;"></p>
 
-### Not for the 1DIDO, 3DI and 5DI extensions 
+### Schemantics
+If you also want to see the schemantics of the boards, you can look at [this folder](https://github.com/andino-systems/Andino-X1/tree/master/doc/Schematics) in the repo.
+
+### Note for the 1DIDO, 3DI and 5DI extensions 
 There are three extensions to set more inputs and relais. You can then choose in the serial interface between these extensions. With the command ``HARD <number>`` (when the standard firmware is running) you can choose between these extensions. 
 - ``HARD 0``: No extension
 - ``HARD 1``: 1 Input and 2 Relay Extension
