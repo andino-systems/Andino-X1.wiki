@@ -1,4 +1,4 @@
-This extension provides an interface via the RS232 UART to a LoRaWAN modem. Its external connection is like the [Dual Channel RS232 Extension](https://github.com/andino-systems/Andino-X1/wiki/Dual-Channel-RS232-Extension) but it can be jumpered to a internal connection.
+This extension provides an interface via the RS232 UART to a LoRaWAN, 2G or 4G modem. Its external connection is like the [Dual Channel RS232 Extension](https://github.com/andino-systems/Andino-X1/wiki/Dual-Channel-RS232-Extension) but it can be jumpered to a internal connection. **You can find it in our shop: [X1 with LoRaWAN-Modem](https://andino.shop/p/andino-x1-mit-raspberry-pi-3-b-lorawan-heatsink-und-rtc), [X1 with 2G-Modem](https://andino.shop/p/andino-x1-mit-raspberry-pi-3-b-2g-modem-heatsink-und-rtc) and [X1 with 4G/LTE-Modem](https://andino.shop/p/andino-x1-mit-raspberry-pi-3-b-4g-lte-modem-heatsink-und-rtc).**
 
 <div style="text-align:center;"><img src="img/rs232-wan-pcb.png" style="height:auto;"></div>
 
