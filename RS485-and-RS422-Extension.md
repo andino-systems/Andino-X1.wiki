@@ -1,3 +1,5 @@
+**You can find the [RS485/RS422 Extension in our shop](https://andino.shop/p/andino-x1-mit-raspberry-pi-3-b-isolierter-rs485-rs422-heatsink-und-rtc).**
+
 This Plugin for the [Andino X1](https://andino.shop/c/hardware-shop/andino-x1), provides a single channel, fully Isolated RS485 extension for the Raspberry Pi or the Arduino Controller. This PlugIn can be jumpered as a two wire, half duplex or as a four wire full duplex interface.
 
 <p style="text-align:center;"><img src="img/rs485-extension-small-300x235.png"  style="width:60%;height:auto;"></p>
