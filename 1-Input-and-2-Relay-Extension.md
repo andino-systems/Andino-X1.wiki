@@ -1,4 +1,4 @@
-This extension provides up to **3 digital inputs** and **4 relais**.
+The [1DI2DO](https://andino.shop/c/hardware-shop/andino-x1) extension provides up to **3 digital inputs** and **4 relais**.
 
 The 1DI2DO extension adds 1 digital input and 2 digital relay output and allows then to use three digital inputs and four relay outputs in total. The Inputs are galvanically isolated to maximum 5kV.
 <p style="text-align:center;"><img src="img/1in2out-shield.png" style="width:70%;height:auto;"></p>
