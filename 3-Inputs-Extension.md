@@ -1,4 +1,6 @@
-This extends the BaseBoard with up to 3 Inputs. The 3DI extension is galvanically isolated to maximum 5 kV as well.
+The [3DI](https://andino.shop/c/hardware-shop/andino-x1) extension allows to use **5 Inputs** in total. 
+
+This extends the BaseBoard with up to 3 Inputs to have 5 Inputs in total. The 3DI extension is galvanically isolated to maximum 5 kV as well.
 
 #### Connectors
 Likewise to the 1DI2DO, the ports from the screw terminal are assigned as in the following picture. The layout of the screw terminal is divided in three parts:
