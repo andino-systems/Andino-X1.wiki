@@ -1,4 +1,4 @@
-This Extension adds a CAN Bus interface to the Raspberry Pi on the Andino X1.
+The [CAN Bus extension](https://andino.shop/p/andino-x1-mit-raspberry-pi-3-b-can-bus-heatsink-und-rtc) adds a CAN Bus interface to the Raspberry Pi on the Andino X1. 
 
 <div style="text-align:center;"><img src="img/can-shield.png" style="width:80%;height:auto;"></div>
 
