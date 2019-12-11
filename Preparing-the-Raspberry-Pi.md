@@ -7,9 +7,14 @@ sudo nano /boot/config.txt
 ```
 And add the following on the end of the file:
 ```bash
+# For RaspberryPis Version < 3
 enable_uart=1
 dtoverlay=pi3-disable-bt-overlay 
 dtoverlay=pi3-miniuart-bt
+# For RaspberryPis Version >= 3
+enable_uart=1
+dtoverlay=disable-bt
+dtoverlay=miniuart-bt
 ```
 
 ### 2. Disable Console on /dev/serial0
