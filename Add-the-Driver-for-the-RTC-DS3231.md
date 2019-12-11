@@ -46,7 +46,7 @@ pi@raspberrypi:~ $ i2cdetect -y 1
 ```
 With the following command we write the current system time in the RTC and write it then to the console output.
 ```bash
-hwchwclock -w
+hwclock -w
 hwclock -r
 ```
 This ``bash`` script sets the NTP Time to the HWClock if a NTP connection is established.
