@@ -5,11 +5,6 @@ wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/doc/RS232
 chmod +x makedts.sh
 ./makedts
 ```
-or alternatively download the dtbo file and copy it to the overlays:
-```bash
-wget https://github.com/andino-systems/Andino-X1/blob/master/doc/RS232/Raspberry/sc16is752-spi0.dtbo
-sudo cp ./sc16is752-spi0.dtbo /boot/overlays/
-```
 Now append in ```/boot/config.txt``` the following parameters:
 ```bash
 dtparam=spi=on
