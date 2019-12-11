@@ -27,8 +27,19 @@ rm -f /etc/adjtime.
 #configure the real RTC
 cp /usr/share/zoneinfo/Europe/Berlin /etc/localtime
 ln -s /home/pi/bin/ntp2hwclock.sh /etc/cron.hourly/ntp2hwclock
-sudo reboot now
 ```
+Before you reboot the raspberry make sure in the file ``/etc/modules`` the module ``i2c-dev`` is listed, like that:
+```bash
+# /etc/modules: kernel modules to load at boot time.
+#
+# This file contains the names of kernel modules that should be loaded
+# at boot time, one per line. Lines beginning with "#" are ignored.
+
+#...
+i2c-dev
+#...
+```
+
 After reboot you can test the RTC. With the ``i2c-tools`` you are able to detect the hardware.
 
 ```bash
