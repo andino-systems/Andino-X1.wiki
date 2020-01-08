@@ -20,12 +20,11 @@ apt-get install -y i2c-tools #install i2c-tools for testing
 
 #remove all of the fake-hwclock stuff
 apt-get purge -y fake-hwclock 
-apt-get remove fake-hwclock -y 
-dpkg --purge fake-hwclock 
-rm -f /etc/adjtime. 
 
 #configure the real RTC
 cp /usr/share/zoneinfo/Europe/Berlin /etc/localtime
+wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/bin/ntp2hwclock.sh
+mv ntp2hwclock.sh /home/pi/bin/
 ln -s /home/pi/bin/ntp2hwclock.sh /etc/cron.hourly/ntp2hwclock
 ```
 Before you reboot the raspberry make sure in the file ``/etc/modules`` the module ``i2c-dev`` is listed, like that:
