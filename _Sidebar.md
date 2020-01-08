@@ -4,7 +4,7 @@
    2. [Add the Driver for the RTC DS3231](https://github.com/andino-systems/Andino-X1/wiki/Add-the-Driver-for-the-RTC-DS3231)
    3. [Programm your own Firmware](https://github.com/andino-systems/Andino-X1/wiki/Programm-your-own-Firmware)
    4. [Install SC16IS752 overlay](https://github.com/andino-systems/Andino-X1/wiki/Install-SC16IS752-overlay)
-5. **[Extensions for the Andino-X1](https://github.com/andino-systems/Andino-X1/wiki/Extensions-for-the-Andino-X1)**
+3. **[Extensions for the Andino-X1](https://github.com/andino-systems/Andino-X1/wiki/Extensions-for-the-Andino-X1)**
    1. [1 Input and 2 Relay Extension](https://github.com/andino-systems/Andino-X1/wiki/1-Input-and-2-Relay-Extension)
    2. [3 Inputs Extension](https://github.com/andino-systems/Andino-X1/wiki/3-Inputs-Extension)
    3. [5 Inputs Extension](https://github.com/andino-systems/Andino-X1/wiki/5-Inputs-Extension)
@@ -13,5 +13,6 @@
    6. [LoRaWAN, 2G and 4G Extension](https://github.com/andino-systems/Andino-X1/wiki/LoRaWAN,-2G-und-4G-Extension)
    7. [ZWave RaZberry Extension](https://github.com/andino-systems/Andino-X1/wiki/ZWave-RaZberry-Extension)
    8. [RS485 and RS422 Extension](https://github.com/andino-systems/Andino-X1/wiki/RS485-and-RS422-Extension)
+4. **[Openhab on Andino X1](https://github.com/andino-systems/Andino-X1/wiki/Openhab-on-Andino-X1)**
 
 
