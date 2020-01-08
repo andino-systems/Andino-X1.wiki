@@ -1,14 +1,9 @@
 For extensions, like the RS232 extension, which map to other serial ports on the RasPi, it is necessary to install an overlay. You can either install it from the dts file:
 ```bash
-wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/src/Raspberry/sc16is752-spi0.dts
-wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/src/Raspberry/makedts.sh
+wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/doc/RS232/Raspberry/sc16is752-spi0.dts
+wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/doc/RS232/Raspberry/makedts.sh
 chmod +x makedts.sh
 ./makedts
-```
-or alternatively download the dtbo file and copy it to the overlays:
-```bash
-wget https://raw.githubusercontent.com/andino-systems/Andino-X1/master/src/Raspberry/sc16is752-spi0.dtbo
-sudo cp ./sc16is752-spi0.dtbo /boot/overlays/
 ```
 Now append in ```/boot/config.txt``` the following parameters:
 ```bash
