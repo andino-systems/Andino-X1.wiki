@@ -41,13 +41,13 @@ That was easy, wow! You can now continue to setup your OpenHab. If you don't kno
 
 If you want to install OpenHab without docker refer to the [OpenHub RasPi documentation](https://www.openhab.org/docs/installation/rasppi.html) or flash their preconfigured [openHABian image](https://www.openhab.org/docs/installation/openhabian.html) on the RasPi. An installation without docker can be faster than with.
 
-## Bindings to Z-Wave and KNX
+## Bindings
 
-### Z-Wave
+### Z-Wave Binding
 There are two bindings you can do: 
-* You can establish a binding the Z-Way server via an ip connection
-* You can also establish a binding directly with a Z-Wave interface device (like the RaZberry) via a serial connection.
-
+1. You can establish a binding the Z-Way server via an ip connection
+2. You can also establish a binding directly with a Z-Wave interface device (like the RaZberry) via a serial connection.
+For the first binding you need to 
 
 
 
