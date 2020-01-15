@@ -55,9 +55,6 @@ Actually this is straight forward if you know about openhab. Go in to the paper 
 5. Great! The server should be now online. After a few moments, your devices should be in the inbox and you can add them as a thing.
 
 
-### KNX Binding
-To be continued...
-
 
 
 
