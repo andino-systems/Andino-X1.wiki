@@ -15,4 +15,6 @@
    8. [RS485 and RS422 Extension](https://github.com/andino-systems/Andino-X1/wiki/RS485-and-RS422-Extension)
 4. **[Openhab on Andino X1](https://github.com/andino-systems/Andino-X1/wiki/Openhab-on-Andino-X1)**
    1. [Z-Wave Binding](https://github.com/andino-systems/Andino-X1/wiki/Z-Wave-Binding)
+   2. [KNX Binding](https://github.com/andino-systems/Andino-X1/wiki/KNX-Binding)
+   3. [Alexa Binding](https://github.com/andino-systems/Andino-X1/wiki/Alexa-Binding)
 
