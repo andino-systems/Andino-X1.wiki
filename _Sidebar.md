@@ -17,4 +17,5 @@
    1. [Z-Wave Binding](https://github.com/andino-systems/Andino-X1/wiki/Z-Wave-Binding)
    2. [KNX Binding](https://github.com/andino-systems/Andino-X1/wiki/KNX-Binding)
    3. [Alexa Binding](https://github.com/andino-systems/Andino-X1/wiki/Alexa-Binding)
+   4. [Connection to Andino](https://github.com/andino-systems/Andino-X1/wiki/Connection-to-Andino)
 
